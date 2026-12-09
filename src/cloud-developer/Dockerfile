@@ -10,7 +10,7 @@ RUN echo 'Adding Google Cloud repository...' && \
     apt-get install --no-install-recommends -yqq \
         google-cloud-cli \
         google-cloud-cli-gke-gcloud-auth-plugin \
-        terraform=1.17.3-1 && \
+        terraform=1.17.2-1 && \
     apt-get clean && \
     rm -rf /var/lib/apt/lists/* && \
     install -d -o $USERNAME -g $USERNAME /var/run/secrets
