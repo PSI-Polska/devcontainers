@@ -168,4 +168,8 @@ RUN curl https://raw.githubusercontent.com/devcontainers/features/refs/heads/mai
     ln -s "$NVM_DIR/versions/node/$(nvm version default)" "$NVM_DIR/default" && \
     npm cache clean --force && \
     npm install -g @angular/cli@21 && \
+    echo "Installing glab orbit..." && \
+    glab orbit --install --yes && \
+    glab config set -g orbit_cli_auto_run true && \
+    glab config set -g orbit_cli_auto_download true && \
     git lfs install

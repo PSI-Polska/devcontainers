@@ -17,7 +17,8 @@ docker pull ghcr.io/psi-polska/devcontainers/base
     * command line completion
 * [docker](https://docs.docker.com/reference/cli/docker/): Docker CLI
 * [git](https://git-scm.com/): distributed version control system
-* [glab](https://github.com/gl-cli/glab): GitLab CLI
+* [glab](https://github.com/gl-cli/glab): GitLab CLI with
+    * [orbit](https://docs.gitlab.com/orbit/): GitLab Orbit CLI (with `orbit_cli_auto_run` and `orbit_cli_auto_download` enabled)
 * [helm](https://helm.sh/): Kubernetes package manager with
     * command line completion
 * [kubectl](https://kubernetes.io/docs/reference/kubectl/): Kubernetes CLI with
